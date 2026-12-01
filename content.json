@@ -559,5 +559,42 @@
       "intro": "Fill this out and it comes straight to my inbox. I'll reply within two business days.",
       "success": "Thank you! Your message is in my inbox and I'll be in touch within two business days."
     }
+  },
+  "testimonials": {
+    "title": "Kind words from people I've worked with",
+    "items": [
+      {
+        "quote": "Greer's video on our sandwiches at Table Mercato led to explosive growth for us. Our bread and sandwich sales doubled in just two WEEKS! This completely changed our business overnight. We ended up winning Boston's Best Sandwich that year and were able to open a store in NYC all due to this social media success. Thank you, Greer!",
+        "name": "Jen Royle",
+        "role": "",
+        "org": "Table Mercato",
+        "featured": true,
+        "caseStudy": "table-mercato"
+      },
+      {
+        "quote": "Greer did a great job with the Today's Collision account, really showing how a traditional business can build a strong presence on social media with the right content. Her FAQ video series was a great example of creating content that connected with the client and helped strengthen their online presence. She's proactive, professional, easy to work with, and someone who genuinely takes ownership of the client relationship.",
+        "name": "Patrick Purcell",
+        "role": "Founder and Principal",
+        "org": "Purcell Agency"
+      },
+      {
+        "quote": "Greer has a strong understanding of the ever-changing social landscape and a knack for translating trends into thoughtful, engaging content. She brings a great balance of creativity and strategic thinking to her work, all while staying organized and on top of the details.",
+        "name": "Megan Wilson",
+        "role": "Head of Social",
+        "org": "Purcell Agency"
+      },
+      {
+        "quote": "Working with Greer was an absolute pleasure! She consistently created engaging content that showcased our team and helped bring our business to life on social media. We regularly had customers mention seeing our videos online, which was a great testament to the impact of her work. Greer was always well-prepared, making video shoots organized, efficient, and quick.",
+        "name": "Bobby C.",
+        "role": "",
+        "org": "Today's Collision Repair Center"
+      },
+      {
+        "quote": "Greer had a great sense of which trending topics and ideas would resonate with our business and audience. We especially enjoyed her creative direction during photo shoots. She always kept the atmosphere fun and relaxed while thinking on her feet and coming up with creative ideas in the moment. Greer brought a wonderful combination of professionalism, creativity, and personality to everything she did, and we truly enjoyed working with her!",
+        "name": "Vicki M.",
+        "role": "",
+        "org": "Today's Collision Repair Center"
+      }
+    ]
   }
 }
